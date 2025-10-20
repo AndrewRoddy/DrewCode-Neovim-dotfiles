@@ -1,12 +1,34 @@
 local map = vim.keymap.set
 
 -- Keybinds for vim
--- if Alt+Q -> Space+m+r
 
--- map({"n","i","x"}, "<M-q>", "<CMD>MarsRun<CR>", { desc="run" })
+-- SPACE+r Closes terminal window (Ctrl+C -> : -> q)
+map({"t"}, "<A-Q>", "<C-\\><C-n><CMD>q<CR>", { desc = "close terminal" })
+
+
+-- :e ~/AppData/Local/nvim/lua/config/plugins/plugins.lua (space P)
+-- (space Q) (run)
+
+
+-- Ctrl+S Saves my code
 map({"n","i","x"}, "<C-s>", "<CMD>w<CR>", { desc="run" })
 
-map({"n","i","x"}, "<C-s>", "<CMD>w<CR>", { desc="run" })
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 if vim.fn.has("gui_running") == 1 or vim.g.neovide then
 	map({ "c" }, "<RightMouse>", '<C-r>"')
