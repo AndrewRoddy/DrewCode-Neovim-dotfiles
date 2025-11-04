@@ -423,22 +423,29 @@ return {
             },
             runners = {
                 asm = {
-                    run = "java -jar C:\\Users\\Andre\\.vscode\\extensions\\ahmz1833.mars-mips-1.0.4\\mars.jar nc me %file%",
+                    run = "java -jar c:\\users\\andre\\.vscode\\extensions\\ahmz1833.mars-mips-1.0.4\\mars.jar nc me %file%",
                     filetypes = { "asm", "mars", "mips" },
                     run_command = "MarsRun",
                 },
                 cpp = {
-                    run = "g++ %file%",
+                    run = "g++ *.cpp  -o a.exe && ./a.exe",
                     filetypes = {"cpp"},
                 },
                 python = {
                     run = "uv run %file%",
                     filetypes = { "python" },
                 },
+                angular = {
+                    run = "ng serve",
+                    filetypes = { "html", "typescript", "scss", "ts"},
+                }
             },
         },
     },
     {
         "nvim-mini/mini.nvim",
     },
+    {
+     "kevinhwang91/nvim-ufo", dependencies = { "kevinhwang91/promise-async" },
+    }
 }

@@ -26,6 +26,7 @@ if vim.g.neovide then
 	opt.termguicolors = true
 	vim.g.neovide_cursor_animation_length = 0.150
 	vim.g.neovide_cursor_trail_size = 0.15
+    vim.g.neovide_title_background_color = "#000000"
 	vim.g.neovide_scale_factor = 1.0
 	local change_scale_factor = function(delta)
 		vim.g.neovide_scale_factor = vim.g.neovide_scale_factor * delta
@@ -87,4 +88,3 @@ opt.winbar = "%{%v:lua.require'nvim-navic'.get_location()%}"
 
 vim.opt.title = true
 vim.opt.titlestring = "C++ Editor" 
-

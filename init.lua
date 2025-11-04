@@ -4,3 +4,5 @@ vim.g.maplocalleader = "\\"
 require("config")
 
 vim.cmd([[colorscheme andrew]])
+
+
